@@ -8,7 +8,7 @@ This project automates the complete social media content creation and publishing
 
 The system uses multiple interconnected n8n workflows to orchestrate the process while keeping a **Human-in-the-Loop** approval step before publishing.
 
-## 🎥 Project Demo
+## Project Demo
 
 Watch the [Loom Video Demonstration](https://drive.google.com/file/d/1SPbwMKv_g8AuL1j1dwQoxzdBAyyBNzNj/view?usp=sharing) to see how the automation works, including the interconnected n8n workflows, AI-powered content generation, Telegram approval process, automated visual creation, and Instagram publishing.
 
